@@ -32,3 +32,17 @@ No invented specifications, credentials, clients, testimonials or downloadable b
 ## Local development
 
 `npm run dev` starts the local server. `npm run db:generate` creates future schema migrations. See README.md for local D1 migration commands. `npx tsc --noEmit` verifies types. `node scripts/check-site.mjs` crawls the local pages and checks enquiry validation, successful storage and retry behavior with clearly marked local test records.
+
+## White, gold and red redesign — November 2026
+
+The UI was rebuilt with a white base, warm metallic-gold headings, red calls to action, soft vignettes, dimensional frames and raised cards. Main destinations now use distinct editorial, collection, product, manufacturing, gallery, resources and contact banner compositions. The site remains private.
+
+Additional image references:
+- Residence: https://images.unsplash.com/photo-1600585154340-be6161a56a0c
+- Living room / sliding openings: https://images.unsplash.com/photo-1600607687939-ce8a6c25118c
+- Material detail: https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea
+- Glass-processing photograph: Pilkington / Szymon Polanski, https://www.pilkington.com/en/gbl/knowledge-hub-selection/architectural-and-technical-glass-knowledge-hub/learn-about-glass-technology/glass-processing
+- Toughened glass reference: https://in.saint-gobain-glass.com/blog/magic-tempered-glass-benefits-applications
+- UPVC reference: https://www.kingfisherwindows.co.uk/windows/upvc-flush-casement-windows-bradford-yorkshire/
+
+These are third-party architectural/product references, not claims about ZEKRO project installations, equipment or facility photography. Replace with company-approved assets for a brand-owned portfolio. The earlier rendered window/UPVC references are no longer used.
