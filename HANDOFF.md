@@ -1,6 +1,6 @@
 # ZEKRO website
 
-React + TypeScript, Next.js App Router conventions running on Vinext / Cloudflare Workers. The Sites plugin owns deployment configuration. Enquiries persist in Cloudflare D1 through POST /api/enquiries.
+React + TypeScript, Next.js App Router conventions running on Vinext / Cloudflare Workers. The Sites plugin owns deployment configuration. The contact form opens a prefilled WhatsApp draft directly. The earlier D1 enquiry endpoint remains available for existing integrations and records.
 
 ## Content
 
@@ -16,9 +16,9 @@ Architectural imagery is reference material, not evidence of ZEKRO installations
 
 ## Enquiries
 
-The form validates server-side, checks request origin, rejects oversized payloads, uses a honeypot and de-duplicates retry submissions by UUID. Records are stored in the `enquiries` table; no public read endpoint exposes them. Success is displayed only after storage succeeds. Local QA records are not deployed.
+The contact form uses browser validation and requires consent, then navigates directly to the verified business WhatsApp chat with name, optional company, phone, email, location, product category, project type and message prefilled. The visitor reviews the draft and taps Send in WhatsApp. It does not call the enquiry API or show a false sent confirmation. Product/type/message query prefills remain supported.
 
-Email notifications and a staff enquiry inbox are not configured. A verified business email and delivery service credentials are needed for email routing. Phone and WhatsApp links use the verified number. A reference is shown after submission, with a WhatsApp handoff option. Before public launch, configure a staff notification/retrieval workflow and a retention policy; add rate limiting for public enquiry traffic.
+The earlier POST /api/enquiries endpoint and existing D1 records are retained. That endpoint validates server-side, checks request origin, rejects oversized payloads, uses a honeypot and de-duplicates retries by UUID. No public read endpoint exposes records. No staff inbox or email notification is configured.
 
 ## Outstanding company material
 
