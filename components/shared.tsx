@@ -1,0 +1,7 @@
+import Link from 'next/link';
+import {Plus} from 'lucide-react';
+import {systems} from '@/lib/content';
+export function Picture({name,alt,className='',eager=false}:{name:string,alt:string,className?:string,eager?:boolean}){return <img src={'/images/'+name+'.jpg'} alt={alt} className={className} loading={eager?'eager':'lazy'} decoding="async"/>}
+export function PageHero({label,title,description,image='architecture'}:{label:string,title:string,description:string,image?:string}){return <section className="page-hero"><Picture name={image} alt="Architectural reference showing glazing and material detail" eager/><div className="page-hero-content"><p className="eyebrow">{label}</p><h1>{title}</h1><p>{description}</p></div><span className="image-note">Architectural reference imagery</span></section>}
+export function SystemCard({system:s}:{system:typeof systems[number]}){return <Link href={'/products/'+s.slug} className="system-card"><div className="card-image"><Picture name={s.image} alt={s.title+' architectural reference'}/><span className="card-plus"><Plus size={22}/></span></div><div className="card-text"><h3>{s.short}</h3><p>{s.tag}</p></div></Link>}
+export function SectionHead({label,title,description,link,labelLink}:{label:string,title:string,description?:string,link?:string,labelLink?:string}){return <div className="section-head reveal"><div><p className="eyebrow">{label}</p><h2>{title}</h2></div>{description&&<p>{description}</p>}{link&&<Link href={link} className="text-link">{labelLink||'Discover more'} <Plus size={15}/></Link>}</div>}
