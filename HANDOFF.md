@@ -50,3 +50,7 @@ These are third-party architectural/product references, not claims about ZEKRO p
 ## Typography update
 
 PayPal Open Regular, Medium and Bold are served locally from public/fonts/, replacing the Google-hosted Manrope import. Font sources: https://www.paypalobjects.com/paypal-ui/fonts/PayPalOpen-{Regular,Medium,Bold}.woff2. Body text is now 18px at the default browser size, buttons and most links are 16px, and headings are roughly 5% larger. Font-size values use rem units so browser text preferences are respected.
+
+## Cinematic header and home banner
+
+The home page uses a rounded, full-width residential photograph with a dark readability gradient, integrated transparent navigation, white/gold typography and pill-shaped quote actions. Scrolling or opening navigation gives the header an opaque white surface. Interior pages retain a white header. Mobile product navigation expands in the menu flow. Reference photograph attribution remains explicit; no client endorsement or completed ZEKRO project is implied.
