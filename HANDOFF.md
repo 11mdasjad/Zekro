@@ -46,3 +46,7 @@ Additional image references:
 - UPVC reference: https://www.kingfisherwindows.co.uk/windows/upvc-flush-casement-windows-bradford-yorkshire/
 
 These are third-party architectural/product references, not claims about ZEKRO project installations, equipment or facility photography. Replace with company-approved assets for a brand-owned portfolio. The earlier rendered window/UPVC references are no longer used.
+
+## Typography update
+
+PayPal Open Regular, Medium and Bold are served locally from public/fonts/, replacing the Google-hosted Manrope import. Font sources: https://www.paypalobjects.com/paypal-ui/fonts/PayPalOpen-{Regular,Medium,Bold}.woff2. Body text is now 18px at the default browser size, buttons and most links are 16px, and headings are roughly 5% larger. Font-size values use rem units so browser text preferences are respected.
