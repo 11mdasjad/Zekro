@@ -1,6 +1,20 @@
-# vinext-starter
+# ZEKRO — Architectural Glass & Aluminium Systems
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
+
+## Vercel deployment
+
+The repository supports native Next.js on Vercel and Vinext on Sites/Cloudflare.
+Vercel reads `vercel.json` and runs `npm run build:vercel` (`next build --webpack`),
+producing the required `.next/routes-manifest.json`. Node.js is pinned to 22.x.
+For a local production check, run `npm run build:vercel`, then
+`npm run start:vercel -- --hostname 127.0.0.1 --port 3000`.
+
+The current enquiry form opens WhatsApp with the visitor's project details.
+The legacy `POST /api/enquiries` endpoint requires Cloudflare D1; on Vercel it
+returns a controlled 503 response for a valid submission because no D1 binding
+is available. It never claims to have saved a record there. The existing
+Cloudflare build and D1 persistence remain available via `npm run build`.
 
 ## Prerequisites
 
