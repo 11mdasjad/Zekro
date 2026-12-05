@@ -26,3 +26,6 @@
 
 /* Keep the hero comfortably readable on intermediate tablet widths. */
 @media (min-width:701px) and (max-width:900px){.hero{grid-template-columns:1fr;gap:35px;padding-top:50px;padding-bottom:65px}.hero-copy{max-width:650px;padding:0}.hero h1{font-size:3.9375rem}.hero-copy>.eyebrow{font-size:0.875rem}.hero-signature{display:none}.hero-scene{width:calc(100% - 40px);max-width:650px;height:460px;margin:10px auto}.hero-image-label{display:block}.hero-material-card{left:-15px}.hero-scene>.floating-detail{left:-15px}.floating-detail strong{font-size:1.0625rem}.floating-detail div>span{font-size:0.875rem}.page-hero{grid-template-columns:1fr;gap:35px;padding-block:50px}.page-hero-content{max-width:650px}.page-hero h1,.page-hero--factory h1,.page-hero--contact h1{font-size:3.4375rem}.page-hero-visual{max-width:650px;width:100%;margin-inline:auto}.page-hero--gallery{padding-bottom:95px}.page-hero--contact .visual-frame{margin-inline:0 20%;height:300px}.page-hero--product .visual-frame{height:400px}}
+
+.visual-frame--natural>img{display:block;object-fit:contain;filter:none}
+.visual-frame--natural .photo-vignette{display:none}
