@@ -1,0 +1,9 @@
+.brochure-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.brochure-gallery figure { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.brochure-gallery-image { aspect-ratio: 4 / 3; background: #f2efe8; display: grid; place-items: center; }
+.brochure-gallery-image img { width: 100%; height: 100%; object-fit: contain; }
+.brochure-gallery figcaption { padding: 17px 20px; font-size: 1rem; font-weight: 500; }
+.brochure-source { margin-top: 24px; margin-bottom: 0; }
+.page-hero--product:has(img[src*="/brochure/"]) .visual-frame > img { object-fit: contain; background: #ede9e0; filter: none; }
+@media (max-width: 900px) { .brochure-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+@media (max-width: 480px) { .brochure-gallery { gap: 12px; } .brochure-gallery figcaption { padding: 12px; font-size: .85rem; } }
