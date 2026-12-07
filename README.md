@@ -145,3 +145,26 @@ The portable build runs Vinext directly without a host `timeout` command. The ma
 
 - [vinext Documentation](https://github.com/cloudflare/vinext)
 - [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+
+## Product reference galleries
+
+The product pages contain ten installation/application references per collection.
+Aluminium windows also have separate ten-image Casement, French and Sliding
+collections. The parent aluminium gallery selects ten photos from those three
+collections. `/gallery` provides product filters and an accessible image viewer.
+Legacy `casment-windows` and `slinding-windows` URLs redirect to the corrected URLs.
+
+Local image files and source manifests live in `public/images/installations/`.
+The three `*-sources.json` manifests preserve source URLs, credits, rights status
+and, where supplied, license links. Images are optimized WebP files; previews
+crop for the card layout and the image viewer shows the full photograph.
+The galleries identify the photos as independent design references, not ZEKRO
+project work. Non-aluminium variant pages show their parent system's collection
+under that system's name, without claiming every image depicts that exact variant.
+
+Manufacturer photographs marked `Permission required for publication` are local
+reference assets; obtain permission or replace them before publishing. Retain
+creator attribution and the license link for Creative Commons photographs, and
+preserve Pexels source and license metadata. Glass applications are visual
+references: a photograph alone does not verify tempering, thickness, performance,
+or compatibility with a particular ZEKRO specification.

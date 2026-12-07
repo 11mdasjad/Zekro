@@ -2,9 +2,9 @@ export type BrochureImage = { image: string; title: string };
 const photo = (image: string, title: string): BrochureImage => ({ image: 'brochure/' + image, title });
 
 export const windowCategoryImages: Record<string, BrochureImage> = {
-  'Casment Windows': photo('casement-window', 'Casement window with an open aluminium sash'),
+  'Casement Windows': photo('casement-window', 'Casement window with an open aluminium sash'),
   'French Windows': photo('french-window', 'French windows with divided glass panes'),
-  'Slinding Windows': photo('sliding-window', 'Aluminium sliding window'),
+  'Sliding Windows': photo('sliding-window', 'Aluminium sliding window'),
 };
 
 const fabricImages = [
@@ -18,7 +18,7 @@ const fabricImages = [
 
 export const brochureGalleries: Record<string, BrochureImage[]> = {
   'aluminium-windows': [
-    windowCategoryImages['Casment Windows'], windowCategoryImages['French Windows'], windowCategoryImages['Slinding Windows'],
+    windowCategoryImages['Casement Windows'], windowCategoryImages['French Windows'], windowCategoryImages['Sliding Windows'],
     photo('fixed-window', 'Fixed windows'), photo('tilt-turn-window', 'Tilt & turn windows'),
   ],
   'fabric-glass': fabricImages,
@@ -44,7 +44,7 @@ export const productionImages: BrochureImage[] = [
 export function brochureVariantImage(system: string, variant?: string): string | undefined {
   if (!variant) return undefined;
   if (system === 'aluminium-windows') {
-    return variant === 'Casment Windows' ? 'brochure/casement-hero' : windowCategoryImages[variant]?.image;
+    return variant === 'Casement Windows' ? 'brochure/casement-hero' : windowCategoryImages[variant]?.image;
   }
   const images: Record<string, Record<string, string>> = {
     'fabric-glass': { 'Fabric Laminated Glass': 'laminated-fabric', 'Decorative Textile Glass': 'linen-fabric', 'Custom Pattern Glass': 'patterned-fabric' },
